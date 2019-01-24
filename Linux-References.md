@@ -1,34 +1,24 @@
 ## Distros:
 
-### Ubuntu
+### Starters:
 
-Good old Ubuntu, clear and probably the most stable.
+1. **Ubuntu** *(And all it's derivatives)*
+2. **Mint** *(And all it's derivatives)*
 
-### CentOS
+### Others:
 
-Is the same as Redhat, but free, without license exchanging only some icons and logos for different ones.
+1. **CentOS** *(Great for servers apparently*
+2. **Debian**
+3. **OpenSUSE**
+4. **Manjaro**
+5. **Elementary OS**
+6. **Fedora**
+7. **ZorinOS**
+8. **Gentoo**
+9. **Ubermix** *(Great for kids)*
+10. **Tails** *(That one that <u>Snowden</u> used and praised)*
 
-
-
-
-
-## Tools:
-
-### PuTTY
-
-• Is used mostly as a Windows kinda thing.
-
-• Port is usually ‘22’ unless given otherwise from the network admin.
-
-• Uses either the IP adress or server name to connect.
-
-• To exit from terminal simply type ‘exit’.
-
-• To connect through a command prompt use the following command “ssh servername”
-
-• If your login ‘name’ is different from your ‘login name’ then type the following “ssh adminuser@servername”
-
-
+There are many more distros and probably more being developed, but this is a pretty good starting list, if I say so myself.
 
 
 
@@ -108,7 +98,7 @@ Is the same as Redhat, but free, without license exchanging only some icons and 
 
 **..**  : The parent directory.
 
-**cd** - : Change to the previous directory.
+**cd** : Change to the previous directory.
 
 To execute a command/file or script in your current directory use “ **cd ./name**"
 
@@ -134,7 +124,7 @@ To execute a command/file or script in your current directory use “ **cd ./nam
 
 **$ ls -l**
 
-​	**-rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data**
+Example: **-rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data**
 
 Permission: **-rw-rw-r--**
 
