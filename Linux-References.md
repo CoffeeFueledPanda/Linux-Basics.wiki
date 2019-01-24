@@ -24,7 +24,7 @@ There are many more distros and probably more being developed, but this is a pre
 
 ## Common Directories:
 
-**/** “Root” top of the system hierarchy.
+**/** : “Root” top of the system hierarchy.
 
 **/bin** : Binaries and other executable programs.
 
