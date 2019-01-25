@@ -189,9 +189,9 @@ Example: **-rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data**
 ```bash
  __Type
 |	
-▼	▼--Group
+▼   ▼--Group
 -rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data
- ▲	   ▲--Other	
+ ▲     ▲--Other	
  |__User
 ```
 
