@@ -1,1 +1,1 @@
-Welcome to the Linux-References wiki!
+Welcome to the Linux-Basics wiki!
