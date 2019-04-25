@@ -1,11 +1,3 @@
----
-author: Coffee Fueled Panda
-
----
-
-[TOC]
-
-
 
 ## Distros:
 
