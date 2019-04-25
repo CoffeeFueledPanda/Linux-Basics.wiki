@@ -1,3 +1,12 @@
+---
+author: Coffee Fueled Panda
+
+---
+
+[TOC]
+
+
+
 ## Distros:
 
 ### Starters:
@@ -7,10 +16,10 @@
 
 ### Others:
 
-1. **CentOS** *(Great for servers apparently*
+1. **CentOS** *(Great for servers apparently*)
 2. **Debian**
 3. **OpenSUSE**
-4. **Manjaro**
+4. **Manjaro** (Great for gamers)
 5. **Elementary OS**
 6. **Fedora**
 7. **ZorinOS**
@@ -189,9 +198,9 @@ Example: **-rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data**
 ```bash
  __Type
 |	
-▼   ▼--Group
+▼	▼--Group
 -rw-rw-r-- 1 rick users 10400 Sep 27 09:30 funnydata.data
- ▲     ▲--Other	
+ ▲	   ▲--Other	
  |__User
 ```
 
@@ -282,7 +291,7 @@ chgrp sales sales.data #Would add the sales group to the "sales.data" file
 
 
 
-### File Creation Mask:
+## File Creation Mask:
 
 - File creation mask determines default permissions.
 - If no mask were used, permissions would be:
@@ -300,7 +309,7 @@ umask [-S] [mode]
 - Sets the file creation mask to mode, if given.
 - Use **-S** for symbolic notation.
 
-#### How does umask work:
+### How does umask work:
 
 |                      | Directory | File     |
 | -------------------- | --------- | -------- |
@@ -314,7 +323,7 @@ umask [-S] [mode]
 | Subtract Umask        | **-002**  | **-002** |
 | Creations Permissions | **775**   | **664**  |
 
-#### Octal Substraction Is an Estimation:
+### Octal Substraction Is an Estimation:
 
 |                      | Directory | File     |
 | -------------------- | --------- | -------- |
@@ -322,14 +331,14 @@ umask [-S] [mode]
 | Subtract Umask       | **-007**  | **-007** |
 | Creations Permission | **770**   | **660*** |
 
-#### Common umask modes:
+### Common umask modes:
 
 - **022**
 - **002**
 - **077**
 - **007**
 
-#### Table of all the resulting permutations of umask:
+### Table of all the resulting permutations of umask:
 
 | Octal | Binary  | Dir Perms | File Perms |
 | ----- | ------- | --------- | ---------- |
@@ -342,7 +351,7 @@ umask [-S] [mode]
 | **6** | **110** | **--x**   | **---**    |
 | **7** | **111** | **---**   | **---**    |
 
-#### Special Modes:
+### Special Modes:
 
 - **umask 0022** is the same as **umask 022**.
 - **chmod 0644** is the same as **chmod 644**.
@@ -353,3 +362,103 @@ umask [-S] [mode]
 
 Take note that the special modes are declared by prepending a character to the octal mode that normally use with **"umask"** or **"chmod"**.
 
+
+
+## Displaying the contents of files:
+
+- **cat file**: Displays the contents of a file.
+- **more file**: Browse through a text file.
+- **less file**: More features than more.
+- **head file**: Output the beginning or top portion of a file.
+- **tail file**: Output the ending or bottom portion of a file.    
+
+### Head and Tail:
+
+- Displays only 10 lines by default.
+
+- Change this behaviour with **(-n)**.
+
+- **n** = number of lines.
+
+  - **tail -15 file.txt** (would display 15 lines of either the beginning/bottom and/or top/bottom of a file)
+
+  
+
+### View files in real time:
+
+- **tail <u>-f</u> file **: Follow the file.
+
+  - Displays data as its being written to the file.
+
+  *<u>(Using **tail** is the best option as it displays what is being written to the file as last-line.)</u>*
+
+
+
+### The find command:
+
+```bash
+find [path] [expression]
+```
+
+- Recursively finds files in path that match <u>**expression**</u>. If no arguments are supplied, it finds all files in the current directory.
+
+### Find options (Expressions):
+
+- **-name pattern**: Find files and directories that match pattern.
+- **-iname pattern**: Like (-name), but ignores case, like upper and lower case characters.
+- **-ls**: Performs an (ls) on each of the items found.
+- **-mtime days**: Finds files that are <u>**days**</u> old.
+- **-size num**: Finds files that are a certain <u>**size**</u>, using the <u>**num**</u> argument.
+- **-newer file**: Finds files that are newer than the supplied <u>**file**</u> argument.
+- **-exec command**: **{} , \ , ;** (Run command against <u>all</u> the files that are found)
+
+
+
+## Delete, copying, moving and renaming files:
+
+### Removing files:
+
+- **rm file**: Remove file.
+- **rm -r dir**: Remove the directory and it's contents.
+- **rm -f file**: Force remove and never prompt for confirmation.
+
+### Copying files:
+
+```bash
+cp [source_file] [destination file]
+#Copy source_file to destination_file
+
+cp [src_file1] [dest_dir]
+#Copy source_file to destination_directory
+
+```
+
+### Cp options:
+
+- **cp -i**: Run in interactive mode.
+- **cp -r**: [source_directory] [destination]
+  - Copy [source directory] recursively to destination.
+
+### Moving and renaming files:
+
+- **mv**: Move or rename files and directories.
+  - **mv** [source] [destination]
+  - **mv -i** [source] [destination]
+    - **-i** enables interactive mode.
+
+### Creating a collection of files:
+
+```bash
+tar - c|x|t f [tarfile] [pattern]
+#Create, extract or list contents of a tar achive using pattern if supplied
+
+```
+
+### Tar options:
+
+- **c** : Create a tar archive.
+- **x** : Extract files from the archive.
+- **t** : Display the table of contents.
+- **v** : Be verbose.
+- **z** : Use compression.
+- **f** : Use this file.
